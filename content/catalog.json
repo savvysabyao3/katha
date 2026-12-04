@@ -1,0 +1,20 @@
+{
+  "fandoms": [
+    { "id": "asoiaf", "name": "A Song of Ice and Fire", "shortName": "ASOIAF", "motif": "crown", "color": "rose" },
+    { "id": "dispatch", "name": "Dispatch", "shortName": "Dispatch", "motif": "spark", "color": "amber" },
+    { "id": "futanari", "name": "Futanari", "shortName": "Futanari", "motif": "flower", "color": "plum" },
+    { "id": "hp", "name": "Harry Potter", "shortName": "Harry Potter", "motif": "star", "color": "sage" },
+    { "id": "lotr", "name": "The Lord of the Rings", "shortName": "Middle-earth", "motif": "leaf", "color": "forest" },
+    { "id": "vikings", "name": "Vikings", "shortName": "Vikings", "motif": "mountain", "color": "slate" }
+  ],
+  "stories": [
+    { "id": "from-the-ashes-a-rose", "fandom": "asoiaf", "title": "From the Ashes, A Rose", "file": "asoiaf/From the Ashes, A Rose - R.zip" },
+    { "id": "the-parent-trap", "fandom": "asoiaf", "title": "The Parent Trap", "file": "asoiaf/The Parent Trap - R.zip" },
+    { "id": "winter-high-sins", "fandom": "asoiaf", "title": "Winter High Sins", "file": "asoiaf/Winter High Sins - R.zip" },
+    { "id": "hr-nightmare", "fandom": "dispatch", "title": "HR Nightmare", "file": "dispatch/HR Nightmare - R.zip" },
+    { "id": "please-please-please", "fandom": "futanari", "title": "Please Please Please", "file": "futanari/Please Please Please - R.zip" },
+    { "id": "the-philosophers-stone-redux", "fandom": "hp", "title": "The Philosopher's Stone Redux", "file": "hp/The Philosopher's Stone Redux - R.zip" },
+    { "id": "the-last-choice-of-arwen-undomiel", "fandom": "lotr", "title": "The Last Choice of Arwen Undómiel", "file": "lotr/The Last Choice of Arwen Undómiel - W.zip" },
+    { "id": "the-stallion-of-the-broken-creed", "fandom": "vikings", "title": "The Stallion of the Broken Creed", "file": "vikings/_The Stallion of the Broken Creed_ - Vikings Lagertha_Athelstan V1.zip" }
+  ]
+}

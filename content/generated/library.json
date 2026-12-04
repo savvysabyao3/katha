@@ -1,0 +1,856 @@
+{
+  "fandoms": [
+    {
+      "id": "asoiaf",
+      "name": "A Song of Ice and Fire",
+      "shortName": "ASOIAF",
+      "motif": "crown",
+      "color": "rose"
+    },
+    {
+      "id": "dispatch",
+      "name": "Dispatch",
+      "shortName": "Dispatch",
+      "motif": "spark",
+      "color": "amber"
+    },
+    {
+      "id": "futanari",
+      "name": "Futanari",
+      "shortName": "Futanari",
+      "motif": "flower",
+      "color": "plum"
+    },
+    {
+      "id": "hp",
+      "name": "Harry Potter",
+      "shortName": "Harry Potter",
+      "motif": "star",
+      "color": "sage"
+    },
+    {
+      "id": "lotr",
+      "name": "The Lord of the Rings",
+      "shortName": "Middle-earth",
+      "motif": "leaf",
+      "color": "forest"
+    },
+    {
+      "id": "vikings",
+      "name": "Vikings",
+      "shortName": "Vikings",
+      "motif": "mountain",
+      "color": "slate"
+    }
+  ],
+  "stories": [
+    {
+      "id": "from-the-ashes-a-rose",
+      "title": "From the Ashes, A Rose",
+      "fandom": "asoiaf",
+      "available": true,
+      "words": 174351,
+      "readingMinutes": 759,
+      "images": 72,
+      "revision": "99fcf6a345c7145812588b02d3bb4d1c89eb9f23c11276344fde311213fbc754",
+      "cover": {
+        "src": "/illustrations/from-the-ashes-a-rose/fb3ffc2035f5278b96d13d45.webp",
+        "width": 1493,
+        "height": 1999
+      },
+      "updatedAt": "2026-12-04T10:23:53.021Z",
+      "headings": [
+        {
+          "id": "section-1",
+          "text": "The Prince of Summerhall",
+          "level": 1
+        },
+        {
+          "id": "section-2",
+          "text": "",
+          "level": 3
+        },
+        {
+          "id": "section-3",
+          "text": "Margaery",
+          "level": 2
+        },
+        {
+          "id": "section-4",
+          "text": "Day One",
+          "level": 3
+        },
+        {
+          "id": "section-5",
+          "text": "Day Two",
+          "level": 3
+        },
+        {
+          "id": "section-6",
+          "text": "Day Three",
+          "level": 3
+        },
+        {
+          "id": "section-7",
+          "text": "Lioness in a Field of Roses",
+          "level": 1
+        },
+        {
+          "id": "section-8",
+          "text": "Myrcella",
+          "level": 2
+        },
+        {
+          "id": "section-9",
+          "text": "Margaery",
+          "level": 2
+        },
+        {
+          "id": "section-10",
+          "text": "Jaehaerys",
+          "level": 2
+        },
+        {
+          "id": "section-11",
+          "text": "Waking Fire",
+          "level": 1
+        },
+        {
+          "id": "section-12",
+          "text": "",
+          "level": 1
+        },
+        {
+          "id": "section-13",
+          "text": "Margaery",
+          "level": 2
+        },
+        {
+          "id": "section-14",
+          "text": "A Dream of Spring",
+          "level": 1
+        },
+        {
+          "id": "section-15",
+          "text": "Jaehaerys",
+          "level": 2
+        },
+        {
+          "id": "section-16",
+          "text": "Margaery",
+          "level": 2
+        },
+        {
+          "id": "section-17",
+          "text": "Jaehaerys",
+          "level": 2
+        },
+        {
+          "id": "section-18",
+          "text": "Olenna",
+          "level": 2
+        },
+        {
+          "id": "section-19",
+          "text": "Myrcella",
+          "level": 2
+        },
+        {
+          "id": "section-20",
+          "text": "Jaehaerys",
+          "level": 2
+        },
+        {
+          "id": "section-21",
+          "text": "The King’s Peace",
+          "level": 1
+        },
+        {
+          "id": "section-22",
+          "text": "Rhaegar",
+          "level": 1
+        },
+        {
+          "id": "section-23",
+          "text": "Dornish Venom",
+          "level": 1
+        },
+        {
+          "id": "section-24",
+          "text": "Rhaegar",
+          "level": 2
+        },
+        {
+          "id": "section-25",
+          "text": "Rhaenys",
+          "level": 2
+        },
+        {
+          "id": "section-26",
+          "text": "Rhaegar",
+          "level": 2
+        },
+        {
+          "id": "section-27",
+          "text": "The Road to King's Landing",
+          "level": 1
+        },
+        {
+          "id": "section-28",
+          "text": "Jaehaerys",
+          "level": 2
+        },
+        {
+          "id": "section-29",
+          "text": "Prodigal Son",
+          "level": 1
+        },
+        {
+          "id": "section-30",
+          "text": "Jaehaerys",
+          "level": 2
+        },
+        {
+          "id": "section-31",
+          "text": "Bonds of Blood",
+          "level": 1
+        },
+        {
+          "id": "section-32",
+          "text": "",
+          "level": 1
+        },
+        {
+          "id": "section-33",
+          "text": "Rhaegar",
+          "level": 2
+        },
+        {
+          "id": "section-34",
+          "text": "Aegon",
+          "level": 2
+        },
+        {
+          "id": "section-35",
+          "text": "Rhaenys",
+          "level": 2
+        },
+        {
+          "id": "section-36",
+          "text": "Rhaenys",
+          "level": 2
+        },
+        {
+          "id": "section-37",
+          "text": "Familial Bonds",
+          "level": 1
+        },
+        {
+          "id": "section-38",
+          "text": "Margaery",
+          "level": 2
+        },
+        {
+          "id": "section-39",
+          "text": "Schemes",
+          "level": 1
+        },
+        {
+          "id": "section-40",
+          "text": "Mend",
+          "level": 1
+        },
+        {
+          "id": "section-41",
+          "text": "Matters of Discretion",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "the-parent-trap",
+      "title": "The Parent Trap",
+      "fandom": "asoiaf",
+      "available": true,
+      "words": 83782,
+      "readingMinutes": 365,
+      "images": 61,
+      "revision": "7711a5adc383f79154a22ecff55caf13d9c170eaa2a62d31f7051d1381645283",
+      "cover": {
+        "src": "/illustrations/the-parent-trap/9bb19afbb904a0efde3065b7.webp",
+        "width": 1493,
+        "height": 1999
+      },
+      "updatedAt": "2026-12-04T10:24:03.309Z",
+      "headings": [
+        {
+          "id": "section-1",
+          "text": "Anamnesis",
+          "level": 1
+        },
+        {
+          "id": "section-2",
+          "text": "Miasma",
+          "level": 1
+        },
+        {
+          "id": "section-3",
+          "text": "Lacuna",
+          "level": 1
+        },
+        {
+          "id": "section-4",
+          "text": "Aperion",
+          "level": 1
+        },
+        {
+          "id": "section-5",
+          "text": "Electra",
+          "level": 1
+        },
+        {
+          "id": "section-6",
+          "text": "Catharsis",
+          "level": 1
+        },
+        {
+          "id": "section-7",
+          "text": "Anagnorisis",
+          "level": 1
+        },
+        {
+          "id": "section-8",
+          "text": "Aletheia",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "winter-high-sins",
+      "title": "Winter High Sins",
+      "fandom": "asoiaf",
+      "available": true,
+      "words": 170871,
+      "readingMinutes": 743,
+      "images": 106,
+      "revision": "6fe95777ee010a9dbfaae3c0d9e556cb60d4c37a301991e96758f2c7568c5cf6",
+      "cover": {
+        "src": "/illustrations/winter-high-sins/e210f394ac6c63b1ad25f9f5.webp",
+        "width": 1493,
+        "height": 1999
+      },
+      "updatedAt": "2026-12-04T08:53:01.082Z",
+      "headings": [
+        {
+          "id": "section-1",
+          "text": "Bleak House",
+          "level": 1
+        },
+        {
+          "id": "section-2",
+          "text": "Jon I",
+          "level": 2
+        },
+        {
+          "id": "section-3",
+          "text": "Daenerys I",
+          "level": 2
+        },
+        {
+          "id": "section-4",
+          "text": "Jon II",
+          "level": 2
+        },
+        {
+          "id": "section-5",
+          "text": "Daenerys II",
+          "level": 2
+        },
+        {
+          "id": "section-6",
+          "text": "Ghost",
+          "level": 1
+        },
+        {
+          "id": "section-7",
+          "text": "Jon III",
+          "level": 2
+        },
+        {
+          "id": "section-8",
+          "text": "Daenerys III",
+          "level": 2
+        },
+        {
+          "id": "section-9",
+          "text": "Jon IV",
+          "level": 2
+        },
+        {
+          "id": "section-10",
+          "text": "Daenerys IV",
+          "level": 2
+        },
+        {
+          "id": "section-11",
+          "text": "Take Care",
+          "level": 1
+        },
+        {
+          "id": "section-12",
+          "text": "Jon V",
+          "level": 2
+        },
+        {
+          "id": "section-13",
+          "text": "Daenerys V",
+          "level": 2
+        },
+        {
+          "id": "section-14",
+          "text": "Jon VI",
+          "level": 2
+        },
+        {
+          "id": "section-15",
+          "text": "Daenerys VI",
+          "level": 2
+        },
+        {
+          "id": "section-16",
+          "text": "Jon VII",
+          "level": 2
+        },
+        {
+          "id": "section-17",
+          "text": "Relief and Rewards",
+          "level": 1
+        },
+        {
+          "id": "section-18",
+          "text": "Jon VIII",
+          "level": 2
+        },
+        {
+          "id": "section-19",
+          "text": "Homecoming",
+          "level": 1
+        },
+        {
+          "id": "section-20",
+          "text": "Robb I",
+          "level": 2
+        },
+        {
+          "id": "section-21",
+          "text": "Daenerys VII",
+          "level": 2
+        },
+        {
+          "id": "section-22",
+          "text": "Jon VII",
+          "level": 2
+        },
+        {
+          "id": "section-23",
+          "text": "Jon VIII",
+          "level": 1
+        },
+        {
+          "id": "section-24",
+          "text": "Sansa I",
+          "level": 2
+        },
+        {
+          "id": "section-25",
+          "text": "Jon IX",
+          "level": 2
+        },
+        {
+          "id": "section-26",
+          "text": "Robb I",
+          "level": 2
+        },
+        {
+          "id": "section-27",
+          "text": "Sansa II",
+          "level": 2
+        },
+        {
+          "id": "section-28",
+          "text": "December Funk",
+          "level": 1
+        },
+        {
+          "id": "section-29",
+          "text": "Jon X",
+          "level": 2
+        },
+        {
+          "id": "section-30",
+          "text": "Daenerys VIII",
+          "level": 2
+        },
+        {
+          "id": "section-31",
+          "text": "Jon XI",
+          "level": 2
+        },
+        {
+          "id": "section-32",
+          "text": "December Funk II",
+          "level": 1
+        },
+        {
+          "id": "section-33",
+          "text": "Jon XII",
+          "level": 2
+        },
+        {
+          "id": "section-34",
+          "text": "Daenerys IX",
+          "level": 2
+        },
+        {
+          "id": "section-35",
+          "text": "Jon XIII",
+          "level": 2
+        },
+        {
+          "id": "section-36",
+          "text": "Trio Date",
+          "level": 1
+        },
+        {
+          "id": "section-37",
+          "text": "Jon XIV",
+          "level": 2
+        },
+        {
+          "id": "section-38",
+          "text": "Daenerys X",
+          "level": 2
+        },
+        {
+          "id": "section-39",
+          "text": "Reuniting the Family",
+          "level": 1
+        },
+        {
+          "id": "section-40",
+          "text": "Daenerys XI",
+          "level": 2
+        },
+        {
+          "id": "section-41",
+          "text": "Jon XV",
+          "level": 2
+        },
+        {
+          "id": "section-42",
+          "text": "Blood Ties",
+          "level": 1
+        },
+        {
+          "id": "section-43",
+          "text": "Jon XVI",
+          "level": 2
+        },
+        {
+          "id": "section-44",
+          "text": "Daenerys XII",
+          "level": 2
+        },
+        {
+          "id": "section-45",
+          "text": "Then",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hr-nightmare",
+      "title": "HR Nightmare",
+      "fandom": "dispatch",
+      "available": true,
+      "words": 27364,
+      "readingMinutes": 119,
+      "images": 4,
+      "revision": "c66d10d6828f5b0baddde1e2b9bcd08f4bcdbc334ed16c28fc8704b6434f2a55",
+      "cover": null,
+      "updatedAt": "2026-12-04T08:53:01.726Z",
+      "headings": [
+        {
+          "id": "section-1",
+          "text": "Prologue",
+          "level": 1
+        },
+        {
+          "id": "section-2",
+          "text": "Operation Cheer-Up Robert",
+          "level": 2
+        },
+        {
+          "id": "section-3",
+          "text": "Morning - Robert’s Apartment",
+          "level": 3
+        },
+        {
+          "id": "section-4",
+          "text": "Robert I",
+          "level": 4
+        },
+        {
+          "id": "section-5",
+          "text": "SDN Level 2",
+          "level": 3
+        },
+        {
+          "id": "section-6",
+          "text": "Lunch Break - Blonde Blazer's Office",
+          "level": 3
+        },
+        {
+          "id": "section-7",
+          "text": "Mandy I",
+          "level": 4
+        },
+        {
+          "id": "section-8",
+          "text": "Later That Afternoon",
+          "level": 3
+        },
+        {
+          "id": "section-9",
+          "text": "Robert II",
+          "level": 4
+        },
+        {
+          "id": "section-10",
+          "text": "Mandy II",
+          "level": 4
+        },
+        {
+          "id": "section-11",
+          "text": "Chapter 2",
+          "level": 1
+        },
+        {
+          "id": "section-12",
+          "text": "The Plan in Motion",
+          "level": 2
+        },
+        {
+          "id": "section-13",
+          "text": "Morning - Robert's Apartment",
+          "level": 3
+        },
+        {
+          "id": "section-14",
+          "text": "Robert II",
+          "level": 4
+        },
+        {
+          "id": "section-15",
+          "text": "Mid-Morning - SDN Office Level 2",
+          "level": 3
+        },
+        {
+          "id": "section-16",
+          "text": "Break Room",
+          "level": 3
+        },
+        {
+          "id": "section-17",
+          "text": "Mid-Afternoon - Prism's Apartment",
+          "level": 3
+        },
+        {
+          "id": "section-18",
+          "text": "Alice",
+          "level": 4
+        },
+        {
+          "id": "section-19",
+          "text": "Chapter 3",
+          "level": 1
+        },
+        {
+          "id": "section-20",
+          "text": "The Island",
+          "level": 2
+        },
+        {
+          "id": "section-21",
+          "text": "??? - Limbo",
+          "level": 3
+        },
+        {
+          "id": "section-22",
+          "text": "Robert IV",
+          "level": 4
+        },
+        {
+          "id": "section-23",
+          "text": "And still they don't stop.(End of Malevola Part 1 of 2)",
+          "level": 3
+        }
+      ]
+    },
+    {
+      "id": "please-please-please",
+      "title": "Please Please Please",
+      "fandom": "futanari",
+      "available": true,
+      "words": 28423,
+      "readingMinutes": 124,
+      "images": 0,
+      "revision": "6fe29adaba3400be4ba594c54a8053d43bbb40df690ba7235145abf4fe9ca5aa",
+      "cover": null,
+      "updatedAt": "2026-12-04T08:53:01.762Z",
+      "headings": [
+        {
+          "id": "section-1",
+          "text": "Cementing Control",
+          "level": 1
+        },
+        {
+          "id": "section-2",
+          "text": "Epilogue: The New Dynamic",
+          "level": 1
+        },
+        {
+          "id": "section-3",
+          "text": "Six Months Later",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "id": "the-philosophers-stone-redux",
+      "title": "The Philosopher's Stone Redux",
+      "fandom": "hp",
+      "available": true,
+      "words": 6908,
+      "readingMinutes": 31,
+      "images": 0,
+      "revision": "6c9b5368b1355072d664b85ccf08cdc6a931ba19dc928089af776b1d3ade3893",
+      "cover": null,
+      "updatedAt": "2026-12-04T08:53:01.775Z",
+      "headings": [
+        {
+          "id": "section-1",
+          "text": "The Boy Who Lived",
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "the-last-choice-of-arwen-undomiel",
+      "title": "The Last Choice of Arwen Undómiel",
+      "fandom": "lotr",
+      "available": true,
+      "words": 99575,
+      "readingMinutes": 433,
+      "images": 0,
+      "revision": "cf4951b72a8d16a5fe19e30b94c3dd98c89a1a22dcfc7c91027e7a81d3c1e229",
+      "cover": null,
+      "updatedAt": "2026-12-04T08:53:01.907Z",
+      "headings": [
+        {
+          "id": "section-1",
+          "text": "Chapter 1: Elrond's Worry",
+          "level": 1
+        },
+        {
+          "id": "section-2",
+          "text": "Chapter 2: The Party",
+          "level": 1
+        },
+        {
+          "id": "section-3",
+          "text": "Chapter 3: Sleepless Night",
+          "level": 1
+        },
+        {
+          "id": "section-4",
+          "text": "Chapter 4: Bath House Encounter",
+          "level": 1
+        },
+        {
+          "id": "section-5",
+          "text": "Chapter 5: The Royal Bedroom",
+          "level": 1
+        },
+        {
+          "id": "section-6",
+          "text": "Chapter 6: The Absent Evenstar",
+          "level": 1
+        },
+        {
+          "id": "section-7",
+          "text": "Chapter 7: The Changed Evenstar",
+          "level": 1
+        },
+        {
+          "id": "section-8",
+          "text": "Arwen's Intervention",
+          "level": 1
+        },
+        {
+          "id": "section-9",
+          "text": "The Power Shift",
+          "level": 1
+        },
+        {
+          "id": "section-10",
+          "text": "Chapter 9: The New Order",
+          "level": 1
+        },
+        {
+          "id": "section-11",
+          "text": "Strategic Planning",
+          "level": 2
+        },
+        {
+          "id": "section-12",
+          "text": "",
+          "level": 1
+        },
+        {
+          "id": "section-13",
+          "text": "Arwen's Crisis of Faith",
+          "level": 2
+        },
+        {
+          "id": "section-14",
+          "text": "The Coronation",
+          "level": 2
+        },
+        {
+          "id": "section-15",
+          "text": "Reunion",
+          "level": 2
+        },
+        {
+          "id": "section-16",
+          "text": "The Royal Chamber",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "id": "the-stallion-of-the-broken-creed",
+      "title": "The Stallion of the Broken Creed",
+      "fandom": "vikings",
+      "available": true,
+      "words": 9437,
+      "readingMinutes": 42,
+      "images": 0,
+      "revision": "794c0ee4cab0d03184b8dbb98a38cbdd8b7416d14abf5e9573349aff52a29e33",
+      "cover": null,
+      "updatedAt": "2026-12-04T08:53:01.931Z",
+      "headings": []
+    }
+  ]
+}
