@@ -8,13 +8,92 @@
     { "id": "vikings", "name": "Vikings", "shortName": "Vikings", "motif": "mountain", "color": "slate" }
   ],
   "stories": [
-    { "id": "from-the-ashes-a-rose", "fandom": "asoiaf", "title": "From the Ashes, A Rose", "file": "asoiaf/From the Ashes, A Rose - R.zip" },
-    { "id": "the-parent-trap", "fandom": "asoiaf", "title": "The Parent Trap", "file": "asoiaf/The Parent Trap - R.zip" },
-    { "id": "winter-high-sins", "fandom": "asoiaf", "title": "Winter High Sins", "file": "asoiaf/Winter High Sins - R.zip" },
-    { "id": "hr-nightmare", "fandom": "dispatch", "title": "HR Nightmare", "file": "dispatch/HR Nightmare - R.zip" },
-    { "id": "please-please-please", "fandom": "futanari", "title": "Please Please Please", "file": "futanari/Please Please Please - R.zip" },
-    { "id": "the-philosophers-stone-redux", "fandom": "hp", "title": "The Philosopher's Stone Redux", "file": "hp/The Philosopher's Stone Redux - R.zip" },
-    { "id": "the-last-choice-of-arwen-undomiel", "fandom": "lotr", "title": "The Last Choice of Arwen Undómiel", "file": "lotr/The Last Choice of Arwen Undómiel - W.zip" },
+    {
+      "id": "from-the-ashes-a-rose", "fandom": "asoiaf", "title": "From the Ashes, A Rose", "file": "asoiaf/From the Ashes, A Rose - R.zip",
+      "chapters": [
+        { "id": "the-prince-of-summerhall", "title": "The Prince of Summerhall", "heading": "The Prince of Summerhall" },
+        { "id": "lioness-in-a-field-of-roses", "title": "Lioness in a Field of Roses", "heading": "Lioness in a Field of Roses" },
+        { "id": "waking-fire", "title": "Waking Fire", "heading": "Waking Fire" },
+        { "id": "a-dream-of-spring", "title": "A Dream of Spring", "heading": "A Dream of Spring" },
+        { "id": "the-kings-peace", "title": "The King's Peace", "heading": "The King's Peace" },
+        { "id": "dornish-venom", "title": "Dornish Venom", "heading": "Dornish Venom" },
+        { "id": "the-road-to-kings-landing", "title": "The Road to King's Landing", "heading": "The Road to King's Landing" },
+        { "id": "prodigal-son", "title": "Prodigal Son", "heading": "Prodigal Son" },
+        { "id": "bonds-of-blood", "title": "Bonds of Blood", "heading": "Bonds of Blood" },
+        { "id": "revelation", "title": "Revelation", "heading": "Revelation" },
+        { "id": "familial-bonds", "title": "Familial Bonds", "heading": "Familial Bonds" },
+        { "id": "schemes", "title": "Schemes", "heading": "Schemes" },
+        { "id": "mend", "title": "Mend", "heading": "Mend" },
+        { "id": "matters-of-discretion", "title": "Matters of Discretion", "heading": "Matters of Discretion" }
+      ]
+    },
+    {
+      "id": "the-parent-trap", "fandom": "asoiaf", "title": "The Parent Trap", "file": "asoiaf/The Parent Trap - R.zip",
+      "chapters": [
+        { "id": "anamnesis", "title": "Anamnesis", "heading": "Anamnesis" },
+        { "id": "miasma", "title": "Miasma", "heading": "Miasma" },
+        { "id": "lacuna", "title": "Lacuna", "heading": "Lacuna" },
+        { "id": "aperion", "title": "Aperion", "heading": "Aperion" },
+        { "id": "electra", "title": "Electra", "heading": "Electra" },
+        { "id": "catharsis", "title": "Catharsis", "heading": "Catharsis" },
+        { "id": "anagnorisis", "title": "Anagnorisis", "heading": "Anagnorisis" },
+        { "id": "aletheia", "title": "Aletheia", "heading": "Aletheia" }
+      ]
+    },
+    {
+      "id": "winter-high-sins", "fandom": "asoiaf", "title": "Winter High Sins", "file": "asoiaf/Winter High Sins - R.zip",
+      "chapters": [
+        { "id": "bleak-house", "title": "Bleak House", "heading": "Bleak House" },
+        { "id": "ghost", "title": "Ghost", "heading": "Ghost" },
+        { "id": "take-care", "title": "Take Care", "heading": "Take Care" },
+        { "id": "relief-and-rewards", "title": "Relief and Rewards", "heading": "Relief and Rewards" },
+        { "id": "homecoming", "title": "Homecoming", "heading": "Homecoming" },
+        { "id": "halloween", "title": "Halloween", "heading": "Halloween" },
+        { "id": "december-funk", "title": "December Funk", "heading": "December Funk" },
+        { "id": "december-funk-ii", "title": "December Funk II", "heading": "December Funk II" },
+        { "id": "trio-date", "title": "Trio Date", "heading": "Trio Date" },
+        { "id": "reuniting-the-family", "title": "Reuniting the Family", "heading": "Reuniting the Family" },
+        { "id": "blood-ties", "title": "Blood Ties", "heading": "Blood Ties" },
+        { "id": "then", "title": "Then", "heading": "Then" }
+      ]
+    },
+    {
+      "id": "hr-nightmare", "fandom": "dispatch", "title": "HR Nightmare", "file": "dispatch/HR Nightmare - R.zip",
+      "chapters": [
+        { "id": "prologue", "title": "Prologue", "heading": "Prologue" },
+        { "id": "prism", "title": "Prism", "heading": "Chapter 2" },
+        { "id": "malevola-i", "title": "Malevola I", "heading": "Chapter 3" }
+      ]
+    },
+    {
+      "id": "please-please-please", "fandom": "futanari", "title": "Please Please Please", "file": "futanari/Please Please Please - R.zip",
+      "chapters": [
+        { "id": "prologue", "title": "Prologue: The Height of Pride", "fromStart": true },
+        { "id": "bimbofication", "title": "Bimbofication", "after": "The collar had sealed her fate the moment it clicked closed around her throat." },
+        { "id": "cementing-control", "title": "Cementing Control", "heading": "Cementing Control" },
+        { "id": "epilogue", "title": "Epilogue", "heading": "Epilogue: The New Dynamic" }
+      ]
+    },
+    {
+      "id": "the-philosophers-stone-redux", "fandom": "hp", "title": "The Philosopher's Stone Redux", "file": "hp/The Philosopher's Stone Redux - R.zip",
+      "chapters": [
+        { "id": "the-boy-who-lived", "title": "The Boy Who Lived", "heading": "The Boy Who Lived" }
+      ]
+    },
+    {
+      "id": "the-last-choice-of-arwen-undomiel", "fandom": "lotr", "title": "The Last Choice of Arwen Undómiel", "file": "lotr/The Last Choice of Arwen Undómiel - W.zip",
+      "chapters": [
+        { "id": "elronds-worry", "title": "Elrond's Worry", "heading": "Chapter 1: Elrond's Worry" },
+        { "id": "party-time", "title": "Party Time", "heading": "Chapter 2: The Party" },
+        { "id": "sleepless-night", "title": "Sleepless Night", "heading": "Chapter 3: Sleepless Night" },
+        { "id": "bath-house-encounter", "title": "Bath House Encounter", "heading": "Chapter 4: Bath House Encounter" },
+        { "id": "the-royal-bedroom", "title": "The Royal Bedroom", "heading": "Chapter 5: The Royal Bedroom" },
+        { "id": "the-absent-evenstar", "title": "The Absent Evenstar", "heading": "Chapter 6: The Absent Evenstar" },
+        { "id": "the-changed-evenstar", "title": "The Changed Evenstar", "heading": "Chapter 7: The Changed Evenstar" },
+        { "id": "arwens-intervention", "title": "Arwen's Intervention", "heading": "Arwen's Intervention" },
+        { "id": "the-new-order", "title": "The New Order", "heading": "Chapter 9: The New Order" }
+      ]
+    },
     { "id": "the-stallion-of-the-broken-creed", "fandom": "vikings", "title": "The Stallion of the Broken Creed", "file": "vikings/_The Stallion of the Broken Creed_ - Vikings Lagertha_Athelstan V1.zip" }
   ]
 }

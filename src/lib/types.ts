@@ -12,6 +12,24 @@ export interface StoryCover {
   height: number;
 }
 
+export interface StoryChapter {
+  id: string;
+  title: string;
+  anchorId: string | null;
+  words: number;
+  readingMinutes: number;
+  images: number;
+  sections: { id: string; text: string }[];
+}
+
+export interface ChapterDefinition {
+  id: string;
+  title: string;
+  heading?: string;
+  after?: string;
+  fromStart?: boolean;
+}
+
 export interface Story {
   id: string;
   fandom: string;
@@ -24,6 +42,7 @@ export interface Story {
   updatedAt: string | null;
   revision: string | null;
   headings: { id: string; text: string; level: number }[];
+  chapters: StoryChapter[];
 }
 
 export interface Library {
@@ -44,6 +63,8 @@ export interface ReadingEntry {
   progress: number;
   bookmarked: boolean;
   lastRead: string | null;
+  chapterId?: string;
+  chapterProgress?: number;
 }
 
 export interface ReaderState {

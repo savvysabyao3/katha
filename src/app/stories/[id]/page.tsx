@@ -1,7 +1,6 @@
 import { notFound } from "next/navigation";
 import { StoryReader } from "@/components/story-reader";
-import { getLibrary, getStoryHtml } from "@/lib/library";
-import { basePath } from "@/lib/paths";
+import { getLibrary, getChapterHtml } from "@/lib/library";
 
 export const dynamicParams = false;
 
@@ -24,7 +23,9 @@ export default async function StoryPage({ params }: { params: Promise<{ id: stri
   const story = stories.find(s => s.id === id);
   if (!story) notFound();
   const fandom = library.fandoms.find(f => f.id === story.fandom)!;
-  const html = (await getStoryHtml(id)).replaceAll("__KATHA_BASE_PATH__", basePath);
+  const chapter = story.chapters[0];
+  if (!chapter) notFound();
+  const html = await getChapterHtml(story, chapter);
   const nextStory = stories[(stories.findIndex(s => s.id === id) + 1) % stories.length];
-  return <StoryReader story={story} fandom={fandom} html={html} nextStory={nextStory?.id === story.id ? undefined : nextStory} />;
+  return <StoryReader key={`${story.id}/${chapter.id}`} story={story} chapter={chapter} fandom={fandom} html={html} nextStory={nextStory?.id === story.id ? undefined : nextStory} />;
 }

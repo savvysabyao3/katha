@@ -6,6 +6,7 @@ import { ArrowDownWideNarrow, ArrowRight, BookOpen, Bookmark, Check, ChevronDown
 import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import type { Fandom, Library, Story } from "@/lib/types";
 import { assetPath } from "@/lib/paths";
+import { storyReadingHref } from "@/lib/chapters";
 import { StoryArtwork } from "./story-artwork";
 import { SiteHeader } from "./site-header";
 import { useReader } from "./reader-provider";
@@ -37,8 +38,8 @@ function StoryCard({ story, fandom }: { story: Story; fandom: Fandom }) {
       </div>
       <div className="card-body">
         <div className="eyebrow card-category">{fandom.name}</div>
-        <h3>{story.available ? <Link href={`/stories/${story.id}/`}>{story.title}</Link> : story.title}</h3>
-        <p className="card-subtitle">{story.available ? "A story from the collection" : "Awaiting a replacement export"}</p>
+        <h3>{story.available ? <Link href={storyReadingHref(story, entry)}>{story.title}</Link> : story.title}</h3>
+        <p className="card-subtitle">{!story.available ? "Awaiting a replacement export" : story.chapters.length > 1 ? `${story.chapters.length} chapters to get lost in` : "A story from the collection"}</p>
         <div className="card-bottom">
           {story.available ? <><span><BookOpen size={13} />{new Intl.NumberFormat("en", { notation: "compact", maximumFractionDigits: 1 }).format(story.words)} words</span><span><Clock3 size={13} />{duration(story.readingMinutes)}</span>{story.images > 0 && <span aria-label={`${story.images} illustrations`}><ImageIcon size={13} />{story.images}</span>}</> : <span className="unavailable-label">Not yet available</span>}
         </div>
@@ -123,7 +124,7 @@ export function LibraryView({ library }: { library: Library }) {
             <a className="button primary-button" href="#collection">Explore the library <ArrowRight size={17} /></a>
             <div className="hero-stats"><span><strong>{available.length}</strong> stories to get lost in</span><i /><span><strong>{library.fandoms.length}</strong> worlds to explore</span></div>
           </div>
-          {featured && featuredFandom && <Link className="featured-story" href={`/stories/${featured.id}/`}>
+          {featured && featuredFandom && <Link className="featured-story" href={storyReadingHref(featured, recent ? state.stories[featured.id] : undefined, true)}>
             <StoryArtwork cover={featured.cover} fandom={featuredFandom} featured />
             <div className="featured-top"><span><Sparkles size={13} />{recent ? "PICK UP WHERE YOU LEFT OFF" : "FROM THE COLLECTION"}</span><ArrowRight size={18} /></div>
             <div className="featured-content"><span className="eyebrow">{featuredFandom.name}</span><h2>{featured.title}</h2><span className="featured-read">{recent ? `Continue reading · ${Math.round(state.stories[featured.id].progress * 100)}%` : `${duration(featured.readingMinutes)} read`}<ArrowRight size={16} /></span></div>

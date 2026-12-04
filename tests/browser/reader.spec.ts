@@ -43,8 +43,8 @@ test("reader preferences, bookmarks, section navigation, and progress persist", 
   await expect(page.locator("html")).toHaveAttribute("data-theme", "sepia");
   await expect(page.locator(".story-prose")).toHaveClass(/font-sans reading-width-wide/);
   await page.getByRole("button", { name: "Bookmark story", exact: true }).click();
-  await page.getByRole("button", { name: "Table of contents" }).click();
-  await expect(dialog.getByRole("navigation", { name: "Story sections" })).toBeVisible();
+  await page.getByRole("button", { name: "Choose chapter", exact: true }).click();
+  await expect(dialog.getByRole("navigation", { name: "Story chapters" })).toBeVisible();
   await page.keyboard.press("Escape");
   await page.evaluate(() => {
     const article = document.querySelector(".story-prose")!;
@@ -69,7 +69,7 @@ test("reader preferences, bookmarks, section navigation, and progress persist", 
 });
 
 test("exported image routes work beneath the repository base path", async ({ page, request }) => {
-  await page.goto("stories/hr-nightmare/");
+  await page.goto("stories/hr-nightmare/chapters/prism/");
   const image = page.locator(".story-prose img").first();
   const source = await image.getAttribute("src");
   expect(source).toMatch(/^\/katha\/illustrations\//);

@@ -265,6 +265,245 @@
           "text": "Matters of Discretion",
           "level": 1
         }
+      ],
+      "chapters": [
+        {
+          "id": "the-prince-of-summerhall",
+          "title": "The Prince of Summerhall",
+          "anchorId": "section-1",
+          "words": 23986,
+          "readingMinutes": 105,
+          "images": 13,
+          "sections": [
+            {
+              "id": "section-3",
+              "text": "Margaery"
+            },
+            {
+              "id": "section-4",
+              "text": "Day One"
+            },
+            {
+              "id": "section-5",
+              "text": "Day Two"
+            },
+            {
+              "id": "section-6",
+              "text": "Day Three"
+            }
+          ]
+        },
+        {
+          "id": "lioness-in-a-field-of-roses",
+          "title": "Lioness in a Field of Roses",
+          "anchorId": "section-7",
+          "words": 15217,
+          "readingMinutes": 67,
+          "images": 5,
+          "sections": [
+            {
+              "id": "section-8",
+              "text": "Myrcella"
+            },
+            {
+              "id": "section-9",
+              "text": "Margaery"
+            },
+            {
+              "id": "section-10",
+              "text": "Jaehaerys"
+            }
+          ]
+        },
+        {
+          "id": "waking-fire",
+          "title": "Waking Fire",
+          "anchorId": "section-11",
+          "words": 10806,
+          "readingMinutes": 47,
+          "images": 2,
+          "sections": [
+            {
+              "id": "section-13",
+              "text": "Margaery"
+            }
+          ]
+        },
+        {
+          "id": "a-dream-of-spring",
+          "title": "A Dream of Spring",
+          "anchorId": "section-14",
+          "words": 15213,
+          "readingMinutes": 67,
+          "images": 4,
+          "sections": [
+            {
+              "id": "section-15",
+              "text": "Jaehaerys"
+            },
+            {
+              "id": "section-16",
+              "text": "Margaery"
+            },
+            {
+              "id": "section-17",
+              "text": "Jaehaerys"
+            },
+            {
+              "id": "section-18",
+              "text": "Olenna"
+            },
+            {
+              "id": "section-19",
+              "text": "Myrcella"
+            },
+            {
+              "id": "section-20",
+              "text": "Jaehaerys"
+            }
+          ]
+        },
+        {
+          "id": "the-kings-peace",
+          "title": "The King's Peace",
+          "anchorId": "section-21",
+          "words": 13203,
+          "readingMinutes": 58,
+          "images": 4,
+          "sections": [
+            {
+              "id": "section-22",
+              "text": "Rhaegar"
+            }
+          ]
+        },
+        {
+          "id": "dornish-venom",
+          "title": "Dornish Venom",
+          "anchorId": "section-23",
+          "words": 14824,
+          "readingMinutes": 65,
+          "images": 3,
+          "sections": [
+            {
+              "id": "section-24",
+              "text": "Rhaegar"
+            },
+            {
+              "id": "section-25",
+              "text": "Rhaenys"
+            },
+            {
+              "id": "section-26",
+              "text": "Rhaegar"
+            }
+          ]
+        },
+        {
+          "id": "the-road-to-kings-landing",
+          "title": "The Road to King's Landing",
+          "anchorId": "section-27",
+          "words": 13317,
+          "readingMinutes": 58,
+          "images": 8,
+          "sections": [
+            {
+              "id": "section-28",
+              "text": "Jaehaerys"
+            }
+          ]
+        },
+        {
+          "id": "prodigal-son",
+          "title": "Prodigal Son",
+          "anchorId": "section-29",
+          "words": 10988,
+          "readingMinutes": 48,
+          "images": 6,
+          "sections": [
+            {
+              "id": "section-30",
+              "text": "Jaehaerys"
+            }
+          ]
+        },
+        {
+          "id": "bonds-of-blood",
+          "title": "Bonds of Blood",
+          "anchorId": "section-31",
+          "words": 10003,
+          "readingMinutes": 44,
+          "images": 0,
+          "sections": [
+            {
+              "id": "section-33",
+              "text": "Rhaegar"
+            },
+            {
+              "id": "section-34",
+              "text": "Aegon"
+            },
+            {
+              "id": "section-35",
+              "text": "Rhaenys"
+            }
+          ]
+        },
+        {
+          "id": "revelation",
+          "title": "Revelation",
+          "anchorId": "chapter-revelation",
+          "words": 5685,
+          "readingMinutes": 25,
+          "images": 1,
+          "sections": [
+            {
+              "id": "section-36",
+              "text": "Rhaenys"
+            }
+          ]
+        },
+        {
+          "id": "familial-bonds",
+          "title": "Familial Bonds",
+          "anchorId": "section-37",
+          "words": 4932,
+          "readingMinutes": 22,
+          "images": 2,
+          "sections": [
+            {
+              "id": "section-38",
+              "text": "Margaery"
+            }
+          ]
+        },
+        {
+          "id": "schemes",
+          "title": "Schemes",
+          "anchorId": "section-39",
+          "words": 12791,
+          "readingMinutes": 56,
+          "images": 5,
+          "sections": []
+        },
+        {
+          "id": "mend",
+          "title": "Mend",
+          "anchorId": "section-40",
+          "words": 10262,
+          "readingMinutes": 45,
+          "images": 14,
+          "sections": []
+        },
+        {
+          "id": "matters-of-discretion",
+          "title": "Matters of Discretion",
+          "anchorId": "section-41",
+          "words": 13085,
+          "readingMinutes": 57,
+          "images": 5,
+          "sections": []
+        }
       ]
     },
     {
@@ -322,6 +561,80 @@
           "id": "section-8",
           "text": "Aletheia",
           "level": 1
+        }
+      ],
+      "chapters": [
+        {
+          "id": "anamnesis",
+          "title": "Anamnesis",
+          "anchorId": "section-1",
+          "words": 3526,
+          "readingMinutes": 16,
+          "images": 2,
+          "sections": []
+        },
+        {
+          "id": "miasma",
+          "title": "Miasma",
+          "anchorId": "section-2",
+          "words": 7518,
+          "readingMinutes": 33,
+          "images": 8,
+          "sections": []
+        },
+        {
+          "id": "lacuna",
+          "title": "Lacuna",
+          "anchorId": "section-3",
+          "words": 8171,
+          "readingMinutes": 36,
+          "images": 8,
+          "sections": []
+        },
+        {
+          "id": "aperion",
+          "title": "Aperion",
+          "anchorId": "section-4",
+          "words": 7619,
+          "readingMinutes": 34,
+          "images": 4,
+          "sections": []
+        },
+        {
+          "id": "electra",
+          "title": "Electra",
+          "anchorId": "section-5",
+          "words": 18973,
+          "readingMinutes": 83,
+          "images": 18,
+          "sections": []
+        },
+        {
+          "id": "catharsis",
+          "title": "Catharsis",
+          "anchorId": "section-6",
+          "words": 12425,
+          "readingMinutes": 55,
+          "images": 8,
+          "sections": []
+        },
+        {
+          "id": "anagnorisis",
+          "title": "Anagnorisis",
+          "anchorId": "section-7",
+          "words": 14716,
+          "readingMinutes": 64,
+          "images": 7,
+          "sections": []
+        },
+        {
+          "id": "aletheia",
+          "title": "Aletheia",
+          "anchorId": "section-8",
+          "words": 10826,
+          "readingMinutes": 48,
+          "images": 6,
+          "sections": []
         }
       ]
     },
@@ -566,6 +879,263 @@
           "text": "Then",
           "level": 1
         }
+      ],
+      "chapters": [
+        {
+          "id": "bleak-house",
+          "title": "Bleak House",
+          "anchorId": "section-1",
+          "words": 13694,
+          "readingMinutes": 60,
+          "images": 6,
+          "sections": [
+            {
+              "id": "section-2",
+              "text": "Jon I"
+            },
+            {
+              "id": "section-3",
+              "text": "Daenerys I"
+            },
+            {
+              "id": "section-4",
+              "text": "Jon II"
+            },
+            {
+              "id": "section-5",
+              "text": "Daenerys II"
+            }
+          ]
+        },
+        {
+          "id": "ghost",
+          "title": "Ghost",
+          "anchorId": "section-6",
+          "words": 13185,
+          "readingMinutes": 58,
+          "images": 10,
+          "sections": [
+            {
+              "id": "section-7",
+              "text": "Jon III"
+            },
+            {
+              "id": "section-8",
+              "text": "Daenerys III"
+            },
+            {
+              "id": "section-9",
+              "text": "Jon IV"
+            },
+            {
+              "id": "section-10",
+              "text": "Daenerys IV"
+            }
+          ]
+        },
+        {
+          "id": "take-care",
+          "title": "Take Care",
+          "anchorId": "section-11",
+          "words": 22129,
+          "readingMinutes": 97,
+          "images": 14,
+          "sections": [
+            {
+              "id": "section-12",
+              "text": "Jon V"
+            },
+            {
+              "id": "section-13",
+              "text": "Daenerys V"
+            },
+            {
+              "id": "section-14",
+              "text": "Jon VI"
+            },
+            {
+              "id": "section-15",
+              "text": "Daenerys VI"
+            },
+            {
+              "id": "section-16",
+              "text": "Jon VII"
+            }
+          ]
+        },
+        {
+          "id": "relief-and-rewards",
+          "title": "Relief and Rewards",
+          "anchorId": "section-17",
+          "words": 17174,
+          "readingMinutes": 75,
+          "images": 13,
+          "sections": [
+            {
+              "id": "section-18",
+              "text": "Jon VIII"
+            }
+          ]
+        },
+        {
+          "id": "homecoming",
+          "title": "Homecoming",
+          "anchorId": "section-19",
+          "words": 15883,
+          "readingMinutes": 70,
+          "images": 12,
+          "sections": [
+            {
+              "id": "section-20",
+              "text": "Robb I"
+            },
+            {
+              "id": "section-21",
+              "text": "Daenerys VII"
+            },
+            {
+              "id": "section-22",
+              "text": "Jon VII"
+            }
+          ]
+        },
+        {
+          "id": "halloween",
+          "title": "Halloween",
+          "anchorId": "chapter-halloween",
+          "words": 10490,
+          "readingMinutes": 46,
+          "images": 11,
+          "sections": [
+            {
+              "id": "section-23",
+              "text": "Jon VIII"
+            },
+            {
+              "id": "section-24",
+              "text": "Sansa I"
+            },
+            {
+              "id": "section-25",
+              "text": "Jon IX"
+            },
+            {
+              "id": "section-26",
+              "text": "Robb I"
+            },
+            {
+              "id": "section-27",
+              "text": "Sansa II"
+            }
+          ]
+        },
+        {
+          "id": "december-funk",
+          "title": "December Funk",
+          "anchorId": "section-28",
+          "words": 12404,
+          "readingMinutes": 54,
+          "images": 4,
+          "sections": [
+            {
+              "id": "section-29",
+              "text": "Jon X"
+            },
+            {
+              "id": "section-30",
+              "text": "Daenerys VIII"
+            },
+            {
+              "id": "section-31",
+              "text": "Jon XI"
+            }
+          ]
+        },
+        {
+          "id": "december-funk-ii",
+          "title": "December Funk II",
+          "anchorId": "section-32",
+          "words": 17902,
+          "readingMinutes": 78,
+          "images": 11,
+          "sections": [
+            {
+              "id": "section-33",
+              "text": "Jon XII"
+            },
+            {
+              "id": "section-34",
+              "text": "Daenerys IX"
+            },
+            {
+              "id": "section-35",
+              "text": "Jon XIII"
+            }
+          ]
+        },
+        {
+          "id": "trio-date",
+          "title": "Trio Date",
+          "anchorId": "section-36",
+          "words": 10766,
+          "readingMinutes": 47,
+          "images": 10,
+          "sections": [
+            {
+              "id": "section-37",
+              "text": "Jon XIV"
+            },
+            {
+              "id": "section-38",
+              "text": "Daenerys X"
+            }
+          ]
+        },
+        {
+          "id": "reuniting-the-family",
+          "title": "Reuniting the Family",
+          "anchorId": "section-39",
+          "words": 12198,
+          "readingMinutes": 54,
+          "images": 12,
+          "sections": [
+            {
+              "id": "section-40",
+              "text": "Daenerys XI"
+            },
+            {
+              "id": "section-41",
+              "text": "Jon XV"
+            }
+          ]
+        },
+        {
+          "id": "blood-ties",
+          "title": "Blood Ties",
+          "anchorId": "section-42",
+          "words": 11757,
+          "readingMinutes": 52,
+          "images": 2,
+          "sections": [
+            {
+              "id": "section-43",
+              "text": "Jon XVI"
+            },
+            {
+              "id": "section-44",
+              "text": "Daenerys XII"
+            }
+          ]
+        },
+        {
+          "id": "then",
+          "title": "Then",
+          "anchorId": "section-45",
+          "words": 13266,
+          "readingMinutes": 58,
+          "images": 1,
+          "sections": []
+        }
       ]
     },
     {
@@ -695,6 +1265,118 @@
           "text": "And still they don't stop.(End of Malevola Part 1 of 2)",
           "level": 3
         }
+      ],
+      "chapters": [
+        {
+          "id": "prologue",
+          "title": "Prologue",
+          "anchorId": "section-1",
+          "words": 4901,
+          "readingMinutes": 22,
+          "images": 0,
+          "sections": [
+            {
+              "id": "section-2",
+              "text": "Operation Cheer-Up Robert"
+            },
+            {
+              "id": "section-3",
+              "text": "Morning - Robert's Apartment"
+            },
+            {
+              "id": "section-4",
+              "text": "Robert I"
+            },
+            {
+              "id": "section-5",
+              "text": "SDN Level 2"
+            },
+            {
+              "id": "section-6",
+              "text": "Lunch Break - Blonde Blazer's Office"
+            },
+            {
+              "id": "section-7",
+              "text": "Mandy I"
+            },
+            {
+              "id": "section-8",
+              "text": "Later That Afternoon"
+            },
+            {
+              "id": "section-9",
+              "text": "Robert II"
+            },
+            {
+              "id": "section-10",
+              "text": "Mandy II"
+            }
+          ]
+        },
+        {
+          "id": "prism",
+          "title": "Prism",
+          "anchorId": "section-11",
+          "words": 15245,
+          "readingMinutes": 67,
+          "images": 1,
+          "sections": [
+            {
+              "id": "section-12",
+              "text": "The Plan in Motion"
+            },
+            {
+              "id": "section-13",
+              "text": "Morning - Robert's Apartment"
+            },
+            {
+              "id": "section-14",
+              "text": "Robert II"
+            },
+            {
+              "id": "section-15",
+              "text": "Mid-Morning - SDN Office Level 2"
+            },
+            {
+              "id": "section-16",
+              "text": "Break Room"
+            },
+            {
+              "id": "section-17",
+              "text": "Mid-Afternoon - Prism's Apartment"
+            },
+            {
+              "id": "section-18",
+              "text": "Alice"
+            }
+          ]
+        },
+        {
+          "id": "malevola-i",
+          "title": "Malevola I",
+          "anchorId": "section-19",
+          "words": 7213,
+          "readingMinutes": 32,
+          "images": 3,
+          "sections": [
+            {
+              "id": "section-20",
+              "text": "The Island"
+            },
+            {
+              "id": "section-21",
+              "text": "??? - Limbo"
+            },
+            {
+              "id": "section-22",
+              "text": "Robert IV"
+            },
+            {
+              "id": "section-23",
+              "text": "And still they don't stop.(End of Malevola Part 1 of 2)"
+            }
+          ]
+        }
       ]
     },
     {
@@ -724,6 +1406,49 @@
           "text": "Six Months Later",
           "level": 2
         }
+      ],
+      "chapters": [
+        {
+          "id": "prologue",
+          "title": "Prologue: The Height of Pride",
+          "anchorId": "chapter-prologue",
+          "words": 10068,
+          "readingMinutes": 44,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "bimbofication",
+          "title": "Bimbofication",
+          "anchorId": "chapter-bimbofication",
+          "words": 7244,
+          "readingMinutes": 32,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "cementing-control",
+          "title": "Cementing Control",
+          "anchorId": "section-1",
+          "words": 8501,
+          "readingMinutes": 37,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "epilogue",
+          "title": "Epilogue",
+          "anchorId": "section-2",
+          "words": 2604,
+          "readingMinutes": 12,
+          "images": 0,
+          "sections": [
+            {
+              "id": "section-3",
+              "text": "Six Months Later"
+            }
+          ]
+        }
       ]
     },
     {
@@ -742,6 +1467,17 @@
           "id": "section-1",
           "text": "The Boy Who Lived",
           "level": 1
+        }
+      ],
+      "chapters": [
+        {
+          "id": "the-boy-who-lived",
+          "title": "The Boy Who Lived",
+          "anchorId": "section-1",
+          "words": 6904,
+          "readingMinutes": 31,
+          "images": 0,
+          "sections": []
         }
       ]
     },
@@ -837,6 +1573,115 @@
           "text": "The Royal Chamber",
           "level": 2
         }
+      ],
+      "chapters": [
+        {
+          "id": "elronds-worry",
+          "title": "Elrond's Worry",
+          "anchorId": "section-1",
+          "words": 6078,
+          "readingMinutes": 27,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "party-time",
+          "title": "Party Time",
+          "anchorId": "section-2",
+          "words": 5059,
+          "readingMinutes": 22,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "sleepless-night",
+          "title": "Sleepless Night",
+          "anchorId": "section-3",
+          "words": 5565,
+          "readingMinutes": 25,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "bath-house-encounter",
+          "title": "Bath House Encounter",
+          "anchorId": "section-4",
+          "words": 4548,
+          "readingMinutes": 20,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "the-royal-bedroom",
+          "title": "The Royal Bedroom",
+          "anchorId": "section-5",
+          "words": 14919,
+          "readingMinutes": 65,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "the-absent-evenstar",
+          "title": "The Absent Evenstar",
+          "anchorId": "section-6",
+          "words": 8789,
+          "readingMinutes": 39,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "the-changed-evenstar",
+          "title": "The Changed Evenstar",
+          "anchorId": "section-7",
+          "words": 9023,
+          "readingMinutes": 40,
+          "images": 0,
+          "sections": []
+        },
+        {
+          "id": "arwens-intervention",
+          "title": "Arwen's Intervention",
+          "anchorId": "section-8",
+          "words": 21999,
+          "readingMinutes": 96,
+          "images": 0,
+          "sections": [
+            {
+              "id": "section-9",
+              "text": "The Power Shift"
+            }
+          ]
+        },
+        {
+          "id": "the-new-order",
+          "title": "The New Order",
+          "anchorId": "section-10",
+          "words": 23556,
+          "readingMinutes": 103,
+          "images": 0,
+          "sections": [
+            {
+              "id": "section-11",
+              "text": "Strategic Planning"
+            },
+            {
+              "id": "section-13",
+              "text": "Arwen's Crisis of Faith"
+            },
+            {
+              "id": "section-14",
+              "text": "The Coronation"
+            },
+            {
+              "id": "section-15",
+              "text": "Reunion"
+            },
+            {
+              "id": "section-16",
+              "text": "The Royal Chamber"
+            }
+          ]
+        }
       ]
     },
     {
@@ -850,7 +1695,18 @@
       "revision": "794c0ee4cab0d03184b8dbb98a38cbdd8b7416d14abf5e9573349aff52a29e33",
       "cover": null,
       "updatedAt": "2026-12-04T08:53:01.931Z",
-      "headings": []
+      "headings": [],
+      "chapters": [
+        {
+          "id": "full-story",
+          "title": "Full story",
+          "anchorId": null,
+          "words": 9437,
+          "readingMinutes": 42,
+          "images": 0,
+          "sections": []
+        }
+      ]
     }
   ]
 }

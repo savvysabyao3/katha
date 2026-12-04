@@ -44,6 +44,27 @@ The importer preserves basic formatting, creates section navigation, strips unsa
 
 Importing the same source does not change its revision or update date. Browser bookmarks belong to the stable story ID; reading progress is a percentage and may shift when the text changes.
 
+### Chapter pages
+
+Chapter maps use the author's confirmed tab names and source boundaries rather than splitting on every HTML heading. The current library includes 14 chapters for From the Ashes, A Rose, eight for The Parent Trap, 12 for Winter High Sins, four for Please Please Please, one for The Philosopher's Stone Redux, and nine for The Last Choice of Arwen Undómiel. HR Nightmare contains three populated chapters in its current export: Prologue, Prism, and Malevola I; the remaining named tabs have no identifiable content in that export. The Vikings story remains a single page.
+
+To configure chapters, add a `chapters` array to the story's entry in `content/catalog.json`:
+
+```json
+"chapters": [
+  { "id": "prologue", "title": "Prologue", "heading": "Prologue" },
+  { "id": "prism", "title": "Prism", "heading": "Chapter 2" }
+]
+```
+
+`heading` matches a unique top-level heading or title paragraph's text, in document order; `title` is the reader-facing tab name. Whitespace and curly apostrophes are normalized when matching. This supports title paragraphs such as Revelation and Halloween without promoting ordinary viewpoint headings into chapters.
+
+Each definition must use exactly one boundary: `heading`, `fromStart: true` for an opening chapter without an exported title, or `after: "A distinctive ending sentence."` to start immediately after a uniquely matching paragraph. Prose boundaries must be confirmed by the author, not inferred. Keep chapter IDs permanent when changing titles or reimporting. A missing, ambiguous, or out-of-order boundary fails the import explicitly rather than guessing. Without a chapter list, the whole story remains one page. Chapters containing only headings, whitespace, and separators are omitted; image-only chapters are retained. The importer records omitted chapter titles in the import report.
+
+Generated chapter files live in `content/generated/chapters/` and must be committed with the rest of the generated content. The first chapter keeps the original story URL; later chapters use `/stories/STORY/chapters/CHAPTER/`. Each chapter has previous/next navigation and a themed chapter menu with one flat level of section links. Cover/front matter is retained at the start of the first non-empty chapter. Links between exported sections are rewritten to their chapter pages.
+
+New reading progress records retain the chapter ID and position as well as overall story progress. Existing browser bookmarks are preserved; legacy whole-story progress is mapped approximately to a chapter by word count.
+
 An unreadable ZIP is reported explicitly, makes the import command exit unsuccessfully, and retains an existing published version if one exists. A story with no successful import is shown as unavailable. Import failures are listed in the import report. The build does not rerun imports, so these failures do not prevent deployment of readable stories.
 
 Original ZIPs are ignored by Git because some exceed GitHub's regular file-size limit. Back them up separately. Generated images are content-addressed; older image files may remain after an update to avoid breaking an existing published version during a failed import. Review and remove unreferenced images when necessary.
@@ -53,7 +74,7 @@ Original ZIPs are ignored by Git because some exceed GitHub's regular file-size 
 - Fandom filtering, sorting, title and full-story-text search.
 - Light, sepia, and dark themes; three typefaces; text size and reading width controls.
 - Story bookmarks, reading progress, and a resume prompt stored in the current browser.
-- Section navigation where the source document contains headings.
+- Separate pages for confirmed chapters, previous/next navigation, and section links where the source document contains headings.
 - Responsive layouts, keyboard navigation, reduced-motion support, and locally rendered typography.
 
 There are no accounts, private drafts, online editor, cloud sync, or reader tracking. Clearing browser storage removes local bookmarks and progress. Source-provided image descriptions are preserved; images without descriptions use a generic fallback that should be replaced with meaningful alt text in the source.

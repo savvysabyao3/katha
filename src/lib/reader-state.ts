@@ -29,6 +29,9 @@ export function parseState(raw: string | null): ReaderState {
         progress: typeof item.progress === "number" && Number.isFinite(item.progress) ? Math.min(1, Math.max(0, item.progress)) : 0,
         bookmarked: item.bookmarked === true,
         lastRead: typeof item.lastRead === "string" && Number.isFinite(Date.parse(item.lastRead)) ? item.lastRead : null,
+        ...(typeof item.chapterId === "string" && /^[a-z0-9-]+$/.test(item.chapterId) && typeof item.chapterProgress === "number" && Number.isFinite(item.chapterProgress)
+          ? { chapterId: item.chapterId, chapterProgress: Math.min(1, Math.max(0, item.chapterProgress)) }
+          : {}),
       };
     }
   }

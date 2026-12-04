@@ -30,5 +30,24 @@ test("every published story and illustration resolves with usable metadata", asy
       assert.equal($("img").first().attr("src"), `__KATHA_BASE_PATH__${story.cover.src}`);
       assert.ok(story.cover.width > 0 && story.cover.height > 0);
     }
+    assert.ok(story.chapters.length > 0);
+    assert.equal(new Set(story.chapters.map(chapter => chapter.id)).size, story.chapters.length);
+    const chapterHtml: string[] = [];
+    for (const chapter of story.chapters) {
+      const body = await readFile(`content/generated/chapters/${story.id}/${chapter.id}.html`, "utf8");
+      const content = load(body);
+      assert.equal(content("img").length, chapter.images);
+      for (const section of chapter.sections) assert.equal(content(`[id="${section.id}"]`).length, 1);
+      if (chapter.anchorId) $(`[id="${chapter.anchorId}"]`).remove();
+      chapterHtml.push(body);
+    }
+    const normalizeText = (html: string) => {
+      const document = load(html);
+      document("br,hr").replaceWith(" ");
+      document("p,div,h1,h2,h3,h4,h5,h6,li,td,th").append(" ");
+      return document("body").text().replace(/\s+/g, " ").trim();
+    };
+    assert.equal(normalizeText(chapterHtml.join("")), normalizeText($("body").html() || ""), `Chapter splitting must retain all story text: ${story.id}`);
+    assert.equal(story.chapters.reduce((sum, chapter) => sum + chapter.images, 0), story.images);
   }
 });

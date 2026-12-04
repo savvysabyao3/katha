@@ -175,6 +175,48 @@ button, a { touch-action: manipulation; }
 .story-meta > span { display: flex; align-items: center; gap: 5px; }
 .story-heading-divider { color: var(--accent); margin: 40px auto 0; font-size: 14px; display: flex; align-items: center; justify-content: center; gap: 22px; }
 .story-heading-divider:before, .story-heading-divider:after { content: ""; width: 60px; height: 1px; background: var(--line); }
+.chapter-heading { max-width: 680px; margin: 15px auto 30px; }
+.chapter-picker { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.chapter-picker > .eyebrow { color: var(--muted); font-size: 9px; white-space: nowrap; letter-spacing: 1.2px; }
+.chapter-picker-controls { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.chapter-menu { min-width: 0; }
+.chapter-menu-trigger { display: flex; align-items: center; gap: 11px; min-height: 46px; max-width: 290px; width: 100%; padding: 10px 13px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text); transition: border-color .2s, background .2s; }
+.chapter-menu-trigger > svg { flex-shrink: 0; color: var(--accent); }
+.chapter-menu-trigger > span { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: var(--serif); font-size: 16px; text-align: left; }
+.chapter-menu-trigger:hover, .chapter-menu-trigger[aria-expanded="true"] { border-color: var(--accent); background: var(--accent-light); }
+.chapter-menu-chevron { margin-left: auto; transition: transform .2s; }
+.chapter-menu-trigger[aria-expanded="true"] .chapter-menu-chevron { transform: rotate(180deg); }
+.chapter-menu-panel { position: fixed; inset: auto; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); box-shadow: 0 16px 50px #12201826, 0 2px 8px #1220180d; overflow: hidden; }
+.chapter-menu-panel:popover-open { display: flex; flex-direction: column; animation: chapter-menu-enter .16s ease-out; }
+.chapter-menu-header { display: flex; align-items: center; gap: 12px; flex-shrink: 0; padding: 21px 18px 18px; border-bottom: 1px solid var(--line); }
+.chapter-menu-header-icon { display: grid; place-items: center; width: 39px; height: 43px; color: var(--accent); background: var(--accent-light); border-radius: 6px; flex-shrink: 0; }
+.chapter-menu-header .eyebrow { font-size: 7px; letter-spacing: 1.4px; color: var(--muted); margin: 0 0 5px; }
+.chapter-menu-header h3 { font-family: var(--serif); font-size: 25px; font-weight: 400; line-height: 1.15; letter-spacing: -.5px; margin: 0; }
+.chapter-menu-header > .icon-button { margin-left: auto; color: var(--muted); min-width: 30px; min-height: 32px; }
+.chapter-menu-body { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; padding: 9px; }
+.chapter-menu-chapters { display: flex; flex-direction: column; gap: 3px; }
+.chapter-menu-chapters > a { display: flex; align-items: center; gap: 13px; padding: 12px 10px; border-radius: 6px; line-height: 1.35; transition: background .15s; }
+.chapter-menu-chapters > a:hover { background: var(--surface-alt); }
+.chapter-menu-chapters > a[aria-current="page"] { background: var(--accent-light); color: var(--accent); }
+.chapter-menu-chapters > a:focus-visible, .chapter-menu-sections a:focus-visible { outline-offset: -2px; }
+.chapter-menu-number { font-family: var(--serif); font-size: 18px; color: var(--muted); min-width: 25px; font-variant-numeric: tabular-nums; align-self: flex-start; padding-top: 1px; }
+.chapter-menu-chapters > a[aria-current="page"] .chapter-menu-number { color: var(--accent); }
+.chapter-menu-label { flex: 1; min-width: 0; font-family: var(--serif); font-size: 17px; }
+.chapter-menu-label small { display: flex; align-items: center; flex-wrap: wrap; column-gap: 7px; font-family: var(--sans); font-size: 9px; color: var(--muted); margin-top: 5px; }
+.chapter-menu-current { flex-shrink: 0; color: var(--accent); }
+.chapter-menu-arrow { flex-shrink: 0; color: var(--muted); opacity: .5; }
+.chapter-menu-sections { padding: 14px 12px 6px; }
+.chapter-menu-chapters + .chapter-menu-sections { margin-top: 10px; border-top: 1px solid var(--line); }
+.chapter-menu-sections > h4 { font-size: 8px; letter-spacing: 1.2px; color: var(--muted); font-weight: 500; margin: 0 0 12px; }
+.chapter-menu-sections > nav { display: flex; flex-direction: column; border-left: 1px solid var(--line); }
+.chapter-menu-sections a { display: flex; align-items: center; gap: 10px; border-radius: 4px; font-size: 12px; padding: 10px 10px 10px 16px; line-height: 1.5; color: var(--muted); }
+.chapter-menu-sections a:hover { color: var(--accent); background: var(--accent-light); }
+.chapter-menu-sections a > svg { margin-left: auto; flex-shrink: 0; }
+.chapter-menu-footer { flex-shrink: 0; padding: 13px 15px; border-top: 1px solid var(--line); font-family: var(--serif); font-style: italic; color: var(--muted); font-size: 12px; text-align: center; }
+@keyframes chapter-menu-enter { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+.chapter-heading > h2 { font-family: var(--serif); font-size: 34px; font-weight: 400; line-height: 1.3; letter-spacing: -.5px; margin: 30px 0 0; scroll-margin-top: 85px; }
+.story-end-actions small { display: block; max-width: 210px; font-size: 10px; opacity: .8; margin-top: 5px; }
+.chapter-library-link { display: block; font-size: 11px; color: var(--accent); margin: 0 0 22px; }
 .story-prose { font-size: var(--reading-font-size); line-height: 1.85; margin: 35px auto 0; overflow-wrap: anywhere; color: var(--text); }
 .reading-width-comfortable { max-width: 680px; }
 .reading-width-wide { max-width: 900px; }
@@ -197,7 +239,7 @@ button, a { touch-action: manipulation; }
 .resume-notice { display: flex; align-items: center; gap: 12px; max-width: 750px; background: var(--accent-light); padding: 16px; border-radius: 5px; margin: 10px auto 30px; font-size: 11px; }
 .resume-notice > div { display: flex; align-items: center; gap: 10px; flex: 1; line-height: 1.6; }
 .resume-notice strong { font-weight: 500; white-space: nowrap; }
-.resume-notice > button:not(.icon-button) { display: flex; align-items: center; gap: 7px; color: var(--accent); white-space: nowrap; font-size: 10px; }
+.resume-notice > button:not(.icon-button), .resume-notice > .resume-link { display: flex; align-items: center; gap: 7px; color: var(--accent); white-space: nowrap; font-size: 10px; }
 .story-end { text-align: center; margin: 80px auto 90px; border-top: 1px solid var(--line); padding-top: 45px; max-width: 680px; color: var(--muted); }
 .end-ornament { font-size: 30px; color: var(--accent); }
 .story-end > p { font-family: var(--serif); font-size: 29px; color: var(--text); margin: 15px 0 10px; }
@@ -230,10 +272,6 @@ button, a { touch-action: manipulation; }
 .segmented-control button { flex: 1; font-size: 11px; padding: 10px; border-radius: 3px; color: var(--muted); }
 .segmented-control .selected { background: var(--surface); color: var(--text); box-shadow: 0 1px 4px #0001; }
 .settings-note { text-align: center; font-size: 9px; color: var(--muted); line-height: 1.7; margin: 27px 0 0; }
-.contents-list { display: flex; flex-direction: column; margin-top: 12px; }
-.contents-list a { display: flex; align-items: center; gap: 12px; font-size: 12px; padding: 15px 0; border-bottom: 1px solid var(--line); line-height: 1.5; }
-.contents-list a > span:first-child { font-size: 9px; color: var(--muted); }
-.contents-list a > svg { margin-left: auto; flex-shrink: 0; }
 
 @media (min-width: 1440px) {
   .header-inner, .library-main { max-width: 1380px; }
@@ -355,11 +393,22 @@ button, a { touch-action: manipulation; }
   .story-meta { font-size: 9px; gap: 8px; }
   .story-fandom { font-size: 8px; letter-spacing: 1.5px; }
   .story-heading-divider { margin-top: 28px; }
+  .chapter-heading { margin-top: 0; margin-bottom: 24px; }
+  .chapter-picker { gap: 8px; }
+  .chapter-picker > .eyebrow { font-size: 8px; letter-spacing: .8px; }
+  .chapter-picker-controls { gap: 0; max-width: 68%; }
+  .chapter-picker-controls > .icon-button { min-width: 29px; }
+  .chapter-menu-trigger { padding: 9px 10px; gap: 7px; min-height: 42px; }
+  .chapter-menu-trigger > svg:first-child { display: none; }
+  .chapter-menu-trigger > span { font-size: 15px; }
+  .chapter-menu-header { padding: 17px 14px 15px; gap: 10px; }
+  .chapter-menu-header h3 { font-size: 23px; }
+  .chapter-heading > h2 { font-size: 30px; margin-top: 25px; }
   .reader-main { padding: 0 22px; }
   .story-prose { line-height: 1.8; margin-top: 17px; }
   .resume-notice { flex-wrap: wrap; position: relative; padding-right: 30px; font-size: 10px; }
   .resume-notice .icon-button { position: absolute; top: 4px; right: 0; }
-  .resume-notice > button:not(.icon-button) { padding-left: 27px; }
+  .resume-notice > button:not(.icon-button), .resume-notice > .resume-link { padding-left: 27px; }
   .story-end-actions { flex-direction: column; }
   .story-end { margin-top: 50px; }
   .dialog-content { padding: 23px; }

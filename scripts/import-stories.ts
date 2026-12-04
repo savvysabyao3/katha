@@ -6,6 +6,7 @@ import sharp from "sharp";
 import catalog from "../content/catalog.json";
 import type { Library, Story } from "../src/lib/types";
 import { convertHtml, normalizeArchivePath, type ImportedImage } from "./import-html";
+import { splitChapters } from "./import-chapters";
 
 const openZip = (filename: string): Promise<ZipFile> => new Promise((resolve, reject) => {
   yauzl.open(filename, { lazyEntries: true, autoClose: false }, (error, zip) => {
@@ -58,6 +59,7 @@ try {
 }
 const stories: Story[] = [];
 const failures: { id: string; error: string }[] = [];
+const omittedChapters: { id: string; titles: string[] }[] = [];
 const search: { id: string; text: string }[] = [];
 let previousSearch: { id: string; text: string }[] = [];
 try {
@@ -90,6 +92,7 @@ for (const source of catalog.stories) {
       imageMap.set(relative, { src: `__KATHA_BASE_PATH__/illustrations/${source.id}/${name}`, width: info.width, height: info.height });
     }
     const converted = convertHtml(html, imageMap, source.title);
+    const split = splitChapters(converted.html, "chapters" in source ? source.chapters : undefined);
     const revision = hash.digest("hex");
     const old = previous.stories.find(s => s.id === source.id);
     const story: Story = {
@@ -99,24 +102,34 @@ for (const source of catalog.stories) {
       cover: converted.cover ? { ...converted.cover, src: converted.cover.src.replace("__KATHA_BASE_PATH__", "") } : null,
       updatedAt: old?.revision === revision ? old.updatedAt : new Date().toISOString(),
       headings: converted.headings,
+      chapters: split.chapters.map(chapter => chapter.metadata),
     };
     const destination = path.join(imageRoot, source.id);
     await mkdir(destination, { recursive: true });
     const newImages = await readdir(staging);
     for (const name of newImages) await rename(path.join(staging, name), path.join(destination, name));
     const htmlDestination = path.join(output, "stories", `${source.id}.html`);
-    await writeFile(`${htmlDestination}.tmp`, converted.html);
+    await writeFile(`${htmlDestination}.tmp`, split.html);
     await rename(`${htmlDestination}.tmp`, htmlDestination);
+    const chapterDirectory = path.join(output, "chapters", source.id);
+    await mkdir(chapterDirectory, { recursive: true });
+    for (const chapter of split.chapters) {
+      const chapterFile = path.join(chapterDirectory, `${chapter.metadata.id}.html`);
+      await writeFile(`${chapterFile}.tmp`, chapter.html);
+      await rename(`${chapterFile}.tmp`, chapterFile);
+    }
     await rm(staging, { recursive: true, force: true });
     stories.push(story);
     search.push({ id: source.id, text: converted.text.normalize("NFKC").toLowerCase() });
-    console.log(`Imported ${source.title}: ${story.words.toLocaleString()} words, ${story.images} images${story.cover ? ", cover found" : ""}`);
+    if (split.omitted.length) omittedChapters.push({ id: source.id, titles: split.omitted });
+    console.log(`Imported ${source.title}: ${story.chapters.length} chapter(s), ${story.words.toLocaleString()} words, ${story.images} images${story.cover ? ", cover found" : ""}`);
+    if (split.omitted.length) console.log(`Omitted empty chapters: ${split.omitted.join(", ")}`);
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error);
     failures.push({ id: source.id, error: message });
     console.error(`FAILED ${source.title}: ${message}`);
     const old = previous.stories.find(s => s.id === source.id);
-    stories.push(old ? { ...old, cover: old.cover || null } : { id: source.id, title: source.title, fandom: source.fandom, available: false, words: 0, readingMinutes: 0, images: 0, cover: null, updatedAt: null, revision: null, headings: [] });
+    stories.push(old ? { ...old, cover: old.cover || null } : { id: source.id, title: source.title, fandom: source.fandom, available: false, words: 0, readingMinutes: 0, images: 0, cover: null, updatedAt: null, revision: null, headings: [], chapters: [] });
     const oldSearch = previousSearch.find(s => s.id === source.id);
     if (oldSearch) search.push(oldSearch);
     await rm(staging, { recursive: true, force: true });
@@ -125,7 +138,7 @@ for (const source of catalog.stories) {
   }
 }
 await writeFile(path.join(output, "library.json"), `${JSON.stringify({ fandoms: catalog.fandoms, stories }, null, 2)}\n`);
-await writeFile(path.join(output, "import-report.json"), `${JSON.stringify({ failures }, null, 2)}\n`);
+await writeFile(path.join(output, "import-report.json"), `${JSON.stringify({ failures, omittedChapters }, null, 2)}\n`);
 await writeFile(path.join(root, "public/search-index.json"), JSON.stringify(search));
 if (failures.length) {
   console.error(`${failures.length} import(s) failed. Previous published versions, if any, were preserved. See content/generated/import-report.json.`);
